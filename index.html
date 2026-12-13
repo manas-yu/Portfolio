@@ -84,7 +84,7 @@ backend engineer · Go · data-heavy systems
         <ul class="stats">
           <li><strong>31K+</strong><span>hospital prices seeded by a pricing engine I designed</span></li>
           <li><strong>5.4s → 0.59s</strong><span>a finance report query, after index-aware joins</span></li>
-          <li><strong>~2.3M</strong><span>users reached by a reward flow I built at CRED</span></li>
+          <li><strong>~5M</strong><span>users reached by a reward flow I built at CRED</span></li>
           <li><strong>40+</strong><span>pull requests merged at Oppia during GSoC</span></li>
         </ul>
       </div>
@@ -106,14 +106,14 @@ backend engineer · Go · data-heavy systems
             <div class="job-body">
               <h3>Software Engineer <span class="at">@ Even Healthcare</span></h3>
               <ul>
-                <li>Designed a payer–tariff <b>pricing engine</b> in <b>Go</b> on <b>Firestore</b> with bulk CSV APIs, seeding <b>31K+</b> prices via idempotent jobs.</li>
-                <li>Shipped an <b>Emergency Room module</b> end to end: visit lifecycle, criteria-based triage and post-care billing from ER tariffs.</li>
-                <li>Built versioned prescription templates with a draft–approval flow and <b>optimistic locking</b>, so edits ship without deploys.</li>
+                <li>Designed a payer–tariff <b>pricing engine</b> in <b>Go</b> on <b>Firestore</b>, seeding <b>31K+</b> prices via idempotent seed jobs and a daily <b>cron</b>.</li>
+                <li>Shipped an <b>Emergency Room module</b> end to end: visit lifecycle, criteria-based triage and bill-after-care orders at ER rates.</li>
                 <li>Cut a <b>PostgreSQL</b> finance report query from <b>5.4s to 0.59s</b> with index-aware joins and SQL CTEs; gated access via <b>RBAC</b>.</li>
+                <li>Built versioned prescription templates with a draft–approval flow and <b>optimistic locking</b>, so edits ship without deploys.</li>
                 <li>Wrote a pharmacy order service with cart pricing, transactional closes and a dose parser for <b>82.5%</b> of prescription lines.</li>
-                <li>Built <b>RESTful</b> admin APIs with transactional <b>bulk CSV ingestion</b> for hospital pricing and catalogues, backed by unit tests.</li>
-                <li>Moved the inpatient <b>bed master</b> off a legacy HIS through a scraper-fed import of 134 beds, with census and billing rules.</li>
                 <li>Refactored procedure logic into <b>pluggable families</b>, adding dialysis, PFT and BCA modules on a shared <b>Protobuf</b> schema.</li>
+                <li>Built <b>RESTful</b> admin APIs with transactional <b>bulk CSV ingestion</b> for hospital pricing and catalogues, backed by unit tests.</li>
+                <li>Migrated the inpatient <b>bed master</b> off a legacy hospital system, importing 134 beds and 62 rooms with census rules.</li>
               </ul>
               <ul class="tags"><li>Go</li><li>Firestore</li><li>PostgreSQL</li><li>Protobuf</li><li>GCP</li><li>Bazel</li></ul>
             </div>
@@ -129,11 +129,11 @@ backend engineer · Go · data-heavy systems
               <ul>
                 <li>Developed <b>Go</b> services in the Backend-for-Frontend (<b>BFF</b>) layer, orchestrating microservices to power server-driven UI.</li>
                 <li>Extended a game-config platform for reward probabilities, slabs and assets, shipping changes without any app releases.</li>
-                <li>Shipped Customer Support full stack: ticket-notes API, callback signals and attachment handling across the app and BFF.</li>
+                <li>Owned <b>Customer Support</b> full stack: ticket-notes API, callback signals and attachment handling across the app and BFF.</li>
                 <li>Designed an extensible JSON-metadata schema with <b>SQL migrations</b>, so new profile fields ship without schema changes.</li>
                 <li>Engineered a Reward Choice Flow spanning the app and BFF layers, rolled out to <b>~5M users</b> with no major incidents.</li>
               </ul>
-              <ul class="tags"><li>Go</li><li>Microservices</li><li>SQL</li><li>Flutter</li></ul>
+              <ul class="tags"><li>Go</li><li>AWS</li><li>DynamoDB</li><li>SQL</li></ul>
             </div>
           </li>
 
@@ -146,7 +146,7 @@ backend engineer · Go · data-heavy systems
               <h3>Backend Engineering Intern <span class="at">@ Swiggy</span></h3>
               <ul>
                 <li>Onboarded payment configuration workflows onto a central <b>Java/Spring Boot</b> platform with role-based access control.</li>
-                <li>Eliminated null pointer exceptions in config services using Optional and regression tests, cutting runtime crashes to zero.</li>
+                <li>Hardened payment-config services with null-safe <b>Optional</b> handling and regression tests, cutting runtime crashes to zero.</li>
                 <li>Removed the <b>DynamoDB DAX</b> cache to end stale payment-config reads, moving to strongly consistent DynamoDB reads.</li>
               </ul>
               <ul class="tags"><li>Java</li><li>Spring Boot</li><li>DynamoDB</li><li>AWS</li></ul>
@@ -165,7 +165,7 @@ backend engineer · Go · data-heavy systems
                 <li>Integrated Android Lint into the <b>Bazel</b> build and built a UI-labeling pipeline, improving accessibility scan results by <b>75%</b>.</li>
                 <li>Co-lead and maintainer of the <b>Dev-Workflow team</b>, driving code reviews, issue triage and contributor workflow design.</li>
               </ul>
-              <ul class="tags"><li>Kotlin</li><li>Bazel</li><li>Open source</li></ul>
+              <ul class="tags"><li>Kotlin</li><li>Bazel</li></ul>
             </div>
           </li>
         </ol>
@@ -204,7 +204,7 @@ backend engineer · Go · data-heavy systems
             <div class="project-body">
               <h3>VibeFetch</h3>
               <p>A Shazam-style song recognizer with a Go backend: FFT spectrogram peaks are paired and hashed into 32-bit fingerprints, and matches are ranked by time-offset alignment. An ingestion pipeline turns Spotify playlists into fingerprints in MongoDB or SQLite, and results stream to the Flutter app over Socket.IO.</p>
-              <ul class="tags"><li>Go</li><li>MongoDB</li><li>SQLite</li><li>Socket.IO</li><li>Flutter</li></ul>
+              <ul class="tags"><li>Go</li><li>MongoDB</li><li>SQLite</li><li>Socket.IO</li></ul>
               <a class="link" href="https://github.com/manas-yu/VibeFetch" target="_blank" rel="noopener">View on GitHub →</a>
             </div>
           </article>
@@ -263,13 +263,15 @@ backend engineer · Go · data-heavy systems
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">04 · Achievements &amp; education</p>
-          <h2>Competitive programming</h2>
+          <h2>Contests and rankings</h2>
         </header>
         <ul class="achievements">
-          <li><strong>1863</strong><span>Knight on LeetCode</span><em>500+ problems solved</em></li>
-          <li><strong>1812</strong><span>4★ on CodeChef</span><em>Rank 211, Starters 196 Div 2</em></li>
-          <li><strong>1437</strong><span>Specialist on Codeforces</span><em>Rank 1240, Round 952 Div 4</em></li>
-          <li><strong>1st</strong><span>Byteforge, Infotsav</span><em>100+ participants · 3rd in CodeRush</em></li>
+          <li><strong>1863</strong><span><a href="https://leetcode.com/u/manas_yu/" target="_blank" rel="noopener">Knight on LeetCode</a></span><em>Best rank 967 · 500+ problems solved</em></li>
+          <li><strong>1812</strong><span><a href="https://www.codechef.com/users/manasgupta733" target="_blank" rel="noopener">4★ on CodeChef</a></span><em>Rank 211, Starters 196 Div 2</em></li>
+          <li><strong>1437</strong><span><a href="https://codeforces.com/profile/FakendL" target="_blank" rel="noopener">Specialist on Codeforces</a></span><em>Rank 1240, Round 952 Div 4</em></li>
+          <li><strong>1st</strong><span><a href="https://drive.google.com/file/d/16v2vGaqGbuSpP3Sax4DZ3pA-G_ngdps7/view?usp=drive_link" target="_blank" rel="noopener">Byteforge, Infotsav</a></span><em>100+ participants · <a href="https://drive.google.com/file/d/1Zi28GQfKf77Ps-eSsPTHcFxmT9Adnzrt/view?usp=drive_link" target="_blank" rel="noopener">3rd in CodeRush</a></em></li>
+          <li><strong>Finalist</strong><span><a href="https://drive.google.com/file/d/1ZJ_uUVulNVgKYwyTjNOs981XZPKYedWo/view?usp=drive_link" target="_blank" rel="noopener">Hacksagon 2025</a></span><em>National hackathon · 600+ teams</em></li>
+          <li><strong>Winner</strong><span><a href="https://lnkd.in/p/g7tFjeiQ" target="_blank" rel="noopener">GDSC Ideathon, IIIT Gwalior</a></span><em>Also gave a <a href="https://lnkd.in/p/gst9tN3H" target="_blank" rel="noopener">tech talk on Flutter</a></em></li>
         </ul>
 
         <div class="edu">

@@ -219,7 +219,9 @@ ul, ol { margin: 0; padding: 0; }
 .skill-group .tags li { font-size: 13px; padding: 5px 11px; }
 
 /* Achievements */
-.achievements { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.achievements { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.achievements a { color: inherit; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+.achievements a:hover { text-decoration-color: currentColor; }
 .achievements li { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; }
 .achievements strong {
   display: block; font-size: 34px; font-weight: 800; letter-spacing: -0.03em;
