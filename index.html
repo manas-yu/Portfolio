@@ -1,368 +1,303 @@
 <!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>My Portfolio</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manas Gupta — Backend Software Engineer</title>
+  <meta name="description" content="Manas Gupta is a backend software engineer at Even Healthcare, building Go services for hospital billing and operations. Previously at CRED, Swiggy and Google Summer of Code.">
+  <meta property="og:title" content="Manas Gupta — Backend Software Engineer">
+  <meta property="og:description" content="Go services for hospital billing and operations at Even Healthcare. Previously CRED, Swiggy and Google Summer of Code.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Manas Gupta, back to top"><span class="brand-mark">mg</span><span class="brand-name">Manas Gupta</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="nav-links" class="nav-links" aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="https://drive.google.com/file/d/1eu7S5WLOyE8o2ZDtyVJ734KOHAepMlxF/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+      </nav>
     </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Software Engineer at Even Healthcare · Bengaluru</p>
+          <h1>I build backend systems that hospitals run on.</h1>
+          <p class="lead">
+            I design and ship Go services for hospital billing and operations: pricing engines, clinical workflows
+            and the APIs behind them. Before Even, I built backend and full-stack features at CRED and Swiggy,
+            and contributed to Oppia through Google Summer of Code.
+          </p>
+          <div class="cta">
+            <a class="btn" href="#experience">See my work</a>
+            <a class="btn btn-ghost" href="mailto:manasgupta337@gmail.com">Get in touch</a>
+          </div>
+          <ul class="social" aria-label="Profiles">
+            <li><a href="https://github.com/manas-yu" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              <span>manas-yu</span></a></li>
+            <li><a href="https://www.linkedin.com/in/manas733/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+              <span>manas733</span></a></li>
+            <li><a href="mailto:manasgupta337@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1.4 2 7.6 5.7L19.6 7H4.4ZM20 8.25l-7.4 5.55a1 1 0 0 1-1.2 0L4 8.25V17h16V8.25Z"/></svg>
+              <span>Email</span></a></li>
+          </ul>
         </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
+
+        <div class="terminal" aria-label="A summary of my stack, styled as a terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span><em>~/manas</em></div>
+<pre><code><span class="c-p">$</span> whoami
+backend engineer · Go · data-heavy systems
+
+<span class="c-p">$</span> cat stack.txt
+<span class="c-k">lang</span>   Go, Java, Kotlin, SQL
+<span class="c-k">data</span>   PostgreSQL, Firestore, DynamoDB
+<span class="c-k">infra</span>  GCP, AWS, Docker, Bazel
+<span class="c-k">apis</span>   REST, Protobuf, RBAC, cron jobs
+
+<span class="c-p">$</span> ./status
+<span class="c-s">●</span> open to backend engineering roles<span class="cursor" aria-hidden="true"></span></code></pre>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="stats">
+          <li><strong>31K+</strong><span>hospital prices seeded by a pricing engine I designed</span></li>
+          <li><strong>5.4s → 0.59s</strong><span>a finance report query, after index-aware joins</span></li>
+          <li><strong>~2.3M</strong><span>users reached by a reward flow I built at CRED</span></li>
+          <li><strong>45+</strong><span>pull requests merged at Oppia during GSoC</span></li>
         </ul>
-    </header>
-    <!-- End header -->
+      </div>
+    </section>
 
-    <div id="lead">
-        <div id="lead-content">
-            <h1>Manas Gupta</h1>
-            <h2>A passionate software developer and competitive programmer.</h2>
-            <a href="https://drive.google.com/file/d/1eu7S5WLOyE8o2ZDtyVJ734KOHAepMlxF/view?usp=sharing"
-                class="btn-rounded-white">Download Resume</a>
+    <section id="experience" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">01 · Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-meta">
+              <span class="job-date">Aug 2026 – Present</span>
+              <span class="job-place">Bengaluru</span>
+            </div>
+            <div class="job-body">
+              <h3>Software Engineer <span class="at">@ Even Healthcare</span></h3>
+              <ul>
+                <li>Designed a payer–tariff <b>pricing engine</b> in <b>Go</b> on <b>Firestore</b> with bulk CSV APIs, seeding <b>31K+</b> prices via idempotent jobs.</li>
+                <li>Shipped an <b>Emergency Room module</b> end to end: visit lifecycle, criteria-based triage and post-care billing from ER tariffs.</li>
+                <li>Built versioned prescription templates with a draft–approval flow and <b>optimistic locking</b>, so edits ship without deploys.</li>
+                <li>Cut a <b>PostgreSQL</b> finance report query from <b>5.4s to 0.59s</b> with index-aware joins and SQL CTEs; gated access via <b>RBAC</b>.</li>
+                <li>Refactored procedure logic into <b>pluggable families</b>, adding dialysis, PFT and BCA modules on a shared <b>Protobuf</b> schema.</li>
+              </ul>
+              <ul class="tags"><li>Go</li><li>Firestore</li><li>PostgreSQL</li><li>Protobuf</li><li>GCP</li><li>Bazel</li></ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-meta">
+              <span class="job-date">Jan 2026 – Aug 2026</span>
+              <span class="job-place">Bengaluru</span>
+            </div>
+            <div class="job-body">
+              <h3>Software Engineering Intern <span class="at">@ CRED</span></h3>
+              <ul>
+                <li>Developed <b>Go</b> services in the Backend-for-Frontend (<b>BFF</b>) layer, orchestrating microservices to power server-driven UI.</li>
+                <li>Extended a game-config platform for reward probabilities, slabs and assets, shipping changes without any app releases.</li>
+                <li>Shipped Customer Support full stack: ticket-notes API, callback signals and attachment handling across the app and BFF.</li>
+                <li>Designed an extensible JSON-metadata schema with <b>SQL migrations</b>, so new profile fields ship without schema changes.</li>
+                <li>Engineered a Reward Choice Flow (Flutter + native via Pigeon APIs), rolled out to <b>~2.3M users</b> with only two minor bugs.</li>
+              </ul>
+              <ul class="tags"><li>Go</li><li>Microservices</li><li>SQL</li><li>Flutter</li></ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-meta">
+              <span class="job-date">Oct 2025 – Dec 2025</span>
+              <span class="job-place">Bengaluru</span>
+            </div>
+            <div class="job-body">
+              <h3>Backend Engineering Intern <span class="at">@ Swiggy</span></h3>
+              <ul>
+                <li>Onboarded payment configuration workflows onto a central <b>Java/Spring Boot</b> platform with role-based access control.</li>
+                <li>Eliminated null pointer exceptions in config services using Optional and regression tests, cutting runtime crashes to zero.</li>
+                <li>Removed the <b>DynamoDB DAX</b> cache to end stale payment-config reads, moving to strongly consistent DynamoDB reads.</li>
+              </ul>
+              <ul class="tags"><li>Java</li><li>Spring Boot</li><li>DynamoDB</li><li>AWS</li></ul>
+            </div>
+          </li>
+
+          <li class="job">
+            <div class="job-meta">
+              <span class="job-date">Jan 2025 – Aug 2025</span>
+              <span class="job-place">Remote</span>
+            </div>
+            <div class="job-body">
+              <h3>Contributor <span class="at">@ Google Summer of Code · Oppia Foundation</span></h3>
+              <ul>
+                <li>Delivered <b>45+ pull requests</b> improving end-user experience and developer workflows across multiple codebase modules.</li>
+                <li>Integrated Android Lint into the <b>Bazel</b> build and built a UI-labeling pipeline, improving accessibility scan results by <b>75%</b>.</li>
+                <li>Co-lead and maintainer of the <b>Dev-Workflow team</b>, driving code reviews, issue triage and contributor workflow design.</li>
+              </ul>
+              <ul class="tags"><li>Kotlin</li><li>Bazel</li><li>Open source</li></ul>
+            </div>
+          </li>
+        </ol>
+
+        <details class="earlier">
+          <summary>Earlier roles</summary>
+          <ul>
+            <li><b>Android Developer, Velocity</b> · Jun – Jul 2024 · A car trading app in Kotlin with MVI, Dagger Hilt, Supabase and Paging 3.</li>
+            <li><b>Flutter Developer, Persistent Digital Commerce</b> · Nov – Dec 2023 · A delivery agent app with Google Maps navigation, on a Node.js and MongoDB backend.</li>
+            <li><b>Application Developer, Cehpoint</b> · Jul – Sep 2023 · An internal project-management app on Firebase, and an e-commerce app.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">02 · Projects</p>
+          <h2>Things I've built</h2>
+        </header>
+
+        <div class="projects">
+          <article class="project project-wide">
+            <div class="project-img"><img src="images/sync_space.png" alt="SyncSpace's collaborative editor" loading="lazy"></div>
+            <div class="project-body">
+              <h3>SyncSpace</h3>
+              <p>A real-time collaboration platform for document editing, file sharing, chat rooms and video calls. RESTful APIs on Node.js and MongoDB with session auth, and WebRTC through an SFU with WebSockets for multi-user calls and live sync.</p>
+              <ul class="tags"><li>Node.js</li><li>MongoDB</li><li>WebRTC</li><li>WebSockets</li><li>Flutter</li></ul>
+              <a class="link" href="https://github.com/manas-yu/SyncSpace" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-img"><img src="images/feed_Stream.jpg" alt="FeedStream's article feed" loading="lazy"></div>
+            <div class="project-body">
+              <h3>FeedStream</h3>
+              <p>An RSS feed aggregator with a Go and PostgreSQL backend. A concurrent XML scraper built on goroutines extracts articles from feeds of any shape; the Kotlin client follows MVI clean architecture.</p>
+              <ul class="tags"><li>Go</li><li>PostgreSQL</li><li>Kotlin</li></ul>
+              <a class="link" href="https://github.com/manas-yu/FeedStream" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-img"><img src="images/vibe_fetch.jpg" alt="VibeFetch identifying a song" loading="lazy"></div>
+            <div class="project-body">
+              <h3>VibeFetch</h3>
+              <p>Identifies music from ambient or system audio with a Go backend doing audio fingerprinting. Streams matches over sockets, links them to YouTube and keeps each user's history.</p>
+              <ul class="tags"><li>Go</li><li>Sockets</li><li>Flutter</li></ul>
+              <a class="link" href="https://github.com/manas-yu/VibeFetch" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-img"><img src="images/xchange.jpg" alt="XchangeTrack's account graph" loading="lazy"></div>
+            <div class="project-body">
+              <h3>XchangeTrack</h3>
+              <p>Maps relationships between accounts from transactions and shared attributes in a Neo4j graph, with backend APIs and an interactive graph view for spotting hidden connections.</p>
+              <ul class="tags"><li>Neo4j</li><li>APIs</li><li>Graphs</li></ul>
+              <a class="link" href="https://github.com/manas-yu/XchangeTrack" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-img"><img src="images/stock.jpeg" alt="StockTrack's market movers screen" loading="lazy"></div>
+            <div class="project-body">
+              <h3>StockTrack</h3>
+              <p>Real-time stock and ETF data on Android from the Alpha Vantage API: top movers, ticker search and company info, with paging and an offline cache.</p>
+              <ul class="tags"><li>Kotlin</li><li>MVI</li><li>Caching</li></ul>
+              <a class="link" href="https://github.com/manas-yu/StockUp" target="_blank" rel="noopener">View on GitHub →</a>
+            </div>
+          </article>
         </div>
-        <!-- End #lead-content -->
+      </div>
+    </section>
 
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
+    <section id="skills" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">03 · Skills</p>
+          <h2>What I work with</h2>
+        </header>
+        <div class="skills">
+          <div class="skill-group"><h3>Languages</h3><ul class="tags"><li>Go</li><li>Java</li><li>Kotlin</li><li>SQL</li><li>C++/C</li><li>JavaScript</li><li>Dart</li></ul></div>
+          <div class="skill-group"><h3>Backend</h3><ul class="tags"><li>REST APIs</li><li>Microservices</li><li>Spring Boot</li><li>Node.js</li><li>Protobuf</li><li>Cron jobs</li><li>RBAC</li></ul></div>
+          <div class="skill-group"><h3>Databases</h3><ul class="tags"><li>PostgreSQL</li><li>DynamoDB</li><li>Firestore</li><li>MongoDB</li><li>Neo4j</li><li>Supabase</li></ul></div>
+          <div class="skill-group"><h3>Cloud &amp; tools</h3><ul class="tags"><li>AWS</li><li>GCP</li><li>Docker</li><li>Bazel</li><li>Git</li><li>Linux</li><li>Postman</li></ul></div>
+          <div class="skill-group"><h3>Mobile</h3><ul class="tags"><li>Flutter</li><li>Jetpack Compose</li><li>Android</li></ul></div>
         </div>
-        <!-- End #lead-down -->
-    </div>
-    <!-- End #lead -->
+      </div>
+    </section>
 
-    <div id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-4">
-                    <h2 class="heading">About Me</h2>
-                </div>
-                <div class="col-md-8">
-                    <p>
-                        I'm Manas Gupta, a passionate and versatile software developer currently pursuing B.Tech in
-                        Information Technology at IIIT Gwalior. I specialize in Android development, full-stack systems,
-                        and building robust, scalable applications. My recent contributions to Oppia Foundation as a
-                        Google Summer of Code contributor involved improving developer workflows and accessibility,
-                        while also integrating Lint into Bazel to uplift code quality.
+    <section id="achievements" class="section section-alt">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">04 · Achievements &amp; education</p>
+          <h2>Competitive programming</h2>
+        </header>
+        <ul class="achievements">
+          <li><strong>1863</strong><span>Knight on LeetCode</span><em>500+ problems solved</em></li>
+          <li><strong>1812</strong><span>4★ on CodeChef</span><em>Rank 211, Starters 196 Div 2</em></li>
+          <li><strong>1437</strong><span>Specialist on Codeforces</span><em>Rank 1240, Round 952 Div 4</em></li>
+          <li><strong>1st</strong><span>Byteforge, Infotsav</span><em>100+ participants · 3rd in CodeRush</em></li>
+        </ul>
 
-                        <br><br>
-
-                        From crafting real-time collaboration platforms like SyncSpace, to developing audio recognition
-                        apps like VibeFetch, I enjoy turning complex ideas into impactful products. I’ve worked across
-                        the stack with technologies like Kotlin, Go, Flutter, Dart, JavaScript, Node.js, Spring Boot,
-                        MongoDB, PostgreSQL, Neo4j, Firebase, WebRTC, and Supabase—using tools like Docker, Git, Android
-                        Studio,
-                        Bazel, Gradle, Figma, and Postman.
-
-                        <br><br>
-
-                        Beyond development, I love competitive programming, with over 350+ Leetcode problems solved and
-                        notable ranks on Codeforces and Codechef.
-
-                        <br><br>
-
-                        I build with purpose, learn with curiosity, and code with intent.
-                    </p>
-
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-            <div data-date="January 2025 – August 2025">
-                <h3>Google Summer of Code</h3>
-                <h4>Contributor -- Oppia Foundation</h4>
-                <p>
-                    During my Google Summer of Code 2025 with the Oppia Foundation, I contributed over 30 pull requests
-                    focused on improving developer workflows, accessibility, and code quality. I integrated Android Lint
-                    with Bazel, co-led the Dev-Workflow team, and built tools like a content description pipeline and an
-                    XML parser in Kotlin. This experience gave me hands-on exposure to large-scale open-source
-                    development and impactful engineering practices.
-                </p>
-            </div>
-
-            <div data-date="June 2024 – July 2024">
-                <h3>Velocity</h3>
-                <h4>Android Developer</h4>
-                <p>
-                    At Velocity, I worked as an Android Developer, where I built a car trading app using Kotlin with MVI
-                    architecture. I designed modular components for buyer, seller, and authentication flows, and
-                    integrated Dagger Hilt for dependency injection, Supabase for backend services, and Paging 3 for
-                    smooth data handling. This project sharpened my skills in scalable Android app development and clean
-                    architecture.
-                </p>
-            </div>
-
-            <div data-date="November 2023 – December 2023">
-                <h3>Persistent Digital Commerce Private Limited</h3>
-                <h4>Flutter Developer</h4>
-                <p>
-                    At Persistent Digital Commerce, I worked as a Flutter Developer on a delivery agent application. I
-                    integrated Google Maps API to implement navigation features, managed active/inactive driver
-                    statuses, and displayed recent orders. I collaborated closely with a backend developer working on
-                    Node.js and MongoDB, ensuring seamless integration between the frontend and backend systems.
-                </p>
-            </div>
-            <div data-date="July 2023 – September 2023">
-                <h3>Cehpoint E-learning and Cyber Security Solutions</h3>
-                <h4>Application Developer</h4>
-                <p>
-                    At Cehpoint, I worked as an Application Developer on an internal project aimed at streamlining
-                    client project management. I connected the frontend to Firebase, implemented key enhancements, and
-                    improved the overall UI/UX to boost team productivity. Additionally, I contributed to the
-                    development of an e-commerce app, further expanding my experience in building scalable and efficient
-                    Flutter applications.
-                </p>
-            </div>
-        </div>
-    </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-        <div class="education-block">
+        <div class="edu">
+          <div>
             <h3>Indian Institute of Information Technology Gwalior</h3>
-            <span class="education-date">November 2022 – July 2026</span>
-            <h4>Bachelor of Technology in Information Technology</h4>
-            <ul>
-                <li>
-                    Current GPA : 8.18
-                </li>
-                <li>
-                    Relevant Coursework: Data Structures, Computer Networking, DBMS, OOPs, Cloud Computing, Operating
-                    System
-                </li>
-            </ul>
+            <p>B.Tech in Information Technology · CGPA 8.18</p>
+            <p class="muted">Data Structures, DBMS, Operating Systems, Computer Networks, OOP, Cloud Computing</p>
+          </div>
+          <span class="job-date">Nov 2022 – Jul 2026</span>
         </div>
-        <!-- End .education-block -->
-    </div>
-    <!-- End #education -->
+      </div>
+    </section>
 
-
-    <!-- End #projects -->
-
-    <div id="projects" class="background-alt">
-        <h2 class="heading">Projects</h2>
-        <div class="container">
-            <div class="row">
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/sync_space.png" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>SyncSpace</h3>
-                        <p>
-                            A collaborative platform built with Flutter, Node.js, and WebRTC, enabling real-time
-                            document editing,
-                            file sharing, chat, and video conferencing. Integrated WebRTC with SFU architecture for
-                            seamless multi-user calls,
-                            used Socket.IO for real-time sync, and implemented secure authentication and session
-                            handling.
-                        </p>
-                        <a href="https://github.com/manas-yu/SyncSpace" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/vibe_fetch.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>VibeFetch</h3>
-                        <p>
-                            A mobile app using Flutter and Go that identifies music from ambient or system audio. It
-                            fetches top matches
-                            and links them to YouTube, storing song history per user. Built with MVVM architecture, used
-                            sockets for real-time updates,
-                            and implemented audio fingerprinting via Base64 and WAV processing.
-
-                        </p>
-                        <a href="https://github.com/manas-yu/VibeFetch" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/stock.jpeg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>StockTrack</h3>
-                        <p>
-                            A modern Android app built in Kotlin that delivers real-time data on stocks and ETFs.
-                            Integrated with the Alpha Vantage API to showcase top market movers, allow ticker searches,
-                            and display essential company info. Engineered with a clean MVI architecture, the app
-                            includes features like pagination, caching for offline access, and dynamic light/dark
-                            theme switching for enhanced UX.
-
-                        </p>
-                        <a href="https://github.com/manas-yu/StockUp" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End #projects -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/xchange.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>XchangeTrack</h3>
-                        <p>
-                            A visualization tool that maps relationships between user accounts
-                            based on transaction data and shared attributes in a Neo4j graph database.
-                            Includes backend API endpoints and a frontend interactive graph interface—
-                            ideal for analyzing network structures and uncovering hidden connections.
-
-                        </p>
-                        <a href="https://github.com/manas-yu/XchangeTrack" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-                <!-- End .project-info -->
-                <div class="project shadow-large">
-                    <div class="project-image">
-                        <img src="images/feed_Stream.jpg" />
-                    </div>
-                    <!-- End .project-image -->
-                    <div class="project-info">
-                        <h3>FeedStream</h3>
-                        <p>
-                            A news and RSS feed aggregator app built in Kotlin with Go backend. Uses MVI architecture,
-                            Paging 3 for performance,
-                            Retrofit for API calls, and a custom XML scraper built with Goroutines for concurrent
-                            article extraction and better speed.
-                        </p>
-                        <a href="https://github.com/manas-yu/FeedStream" target="_blank">View Project</a>
-                    </div>
-                    <!-- End .project-info -->
-                </div>
-            </div>
+    <section id="contact" class="section contact">
+      <div class="wrap">
+        <p class="kicker">05 · Contact</p>
+        <h2>Let's talk backend.</h2>
+        <p class="lead">I'm open to backend engineering roles and interesting problems in data-heavy systems. The quickest way to reach me is email.</p>
+        <div class="cta cta-center">
+          <a class="btn" href="mailto:manasgupta337@gmail.com">manasgupta337@gmail.com</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/manas733/" target="_blank" rel="noopener">LinkedIn</a>
         </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Manas Gupta</span>
+      <a href="#top">Back to top ↑</a>
     </div>
-    <div id="skills">
-        <h2 class="heading">Skills</h2>
-        <ul>
-            <li>Kotlin</li>
-            <li>Go</li>
-            <li>Java</li>
-            <li>C++</li>
-            <li>Dart</li>
-            <li>JavaScript</li>
-            <li>SQL</li>
-            <li>Flutter</li>
-            <li>Jetpack Compose</li>
-            <li>Android (Espresso, Robolectric)</li>
-            <li>Gradle</li>
-            <li>Bazel</li>
-            <li>XML</li>
-            <li>Spring Boot</li>
-            <li>Node.js</li>
-            <li>Neo4j</li>
-            <li>PostgreSQL</li>
-            <li>MongoDB</li>
-            <li>Firebase</li>
-            <li>Supabase</li>
-            <li>Docker</li>
-            <li>Git</li>
-            <li>Linux</li>
-            <li>Figma</li>
-            <li>Postman</li>
-        </ul>
+  </footer>
 
-    </div>
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Get in Touch</h2>
-        <div id="contact-form">
-            <form method="POST" action="https://formspree.io/manasgupta733@gmail.com">
-                <input type="hidden" name="_subject" value="Contact request from personal website" />
-                <input type="email" name="_replyto" placeholder="Your email" required>
-                <textarea name="message" placeholder="Your message" required></textarea>
-                <button type="submit">Send</button>
-            </form>
-        </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2022</span> Manas Gupta
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/manas-yu" target="_blank"><i class="fa fa-github"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/manas733/" target="_blank"><i class="fa fa-linkedin"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <script src="js/scripts.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
