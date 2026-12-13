@@ -73,7 +73,7 @@ backend engineer · Go · data-heavy systems
 <span class="c-k">lang</span>   Go, Java, Kotlin, SQL
 <span class="c-k">data</span>   PostgreSQL, Firestore, DynamoDB
 <span class="c-k">infra</span>  GCP, AWS, Docker, Bazel
-<span class="c-k">apis</span>   REST, Protobuf, RBAC, cron jobs
+<span class="c-k">apis</span>   REST, Socket.IO, Protobuf, RBAC
 
 <span class="c-p">$</span> ./status
 <span class="c-s">●</span> open to backend engineering roles<span class="cursor" aria-hidden="true"></span></code></pre>
@@ -110,7 +110,7 @@ backend engineer · Go · data-heavy systems
                 <li>Shipped an <b>Emergency Room module</b> end to end: visit lifecycle, criteria-based triage and post-care billing from ER tariffs.</li>
                 <li>Built versioned prescription templates with a draft–approval flow and <b>optimistic locking</b>, so edits ship without deploys.</li>
                 <li>Cut a <b>PostgreSQL</b> finance report query from <b>5.4s to 0.59s</b> with index-aware joins and SQL CTEs; gated access via <b>RBAC</b>.</li>
-                <li>Shipped a pharmacy order service with transactional closes, a dose parser for <b>82.5%</b> of prescription lines and cart pricing.</li>
+                <li>Wrote a pharmacy order service with cart pricing, transactional closes and a dose parser for <b>82.5%</b> of prescription lines.</li>
                 <li>Built <b>RESTful</b> admin APIs with transactional <b>bulk CSV ingestion</b> for hospital pricing and catalogues, backed by unit tests.</li>
                 <li>Moved the inpatient <b>bed master</b> off a legacy HIS through a scraper-fed import of 134 beds, with census and billing rules.</li>
                 <li>Refactored procedure logic into <b>pluggable families</b>, adding dialysis, PFT and BCA modules on a shared <b>Protobuf</b> schema.</li>
@@ -131,7 +131,7 @@ backend engineer · Go · data-heavy systems
                 <li>Extended a game-config platform for reward probabilities, slabs and assets, shipping changes without any app releases.</li>
                 <li>Shipped Customer Support full stack: ticket-notes API, callback signals and attachment handling across the app and BFF.</li>
                 <li>Designed an extensible JSON-metadata schema with <b>SQL migrations</b>, so new profile fields ship without schema changes.</li>
-                <li>Engineered a Reward Choice Flow (Flutter + native via Pigeon APIs), rolled out to <b>~2.3M users</b> with only two minor bugs.</li>
+                <li>Engineered a Reward Choice Flow spanning the app and BFF layers, rolled out to <b>~5M users</b> with no major incidents.</li>
               </ul>
               <ul class="tags"><li>Go</li><li>Microservices</li><li>SQL</li><li>Flutter</li></ul>
             </div>
@@ -251,7 +251,7 @@ backend engineer · Go · data-heavy systems
         </header>
         <div class="skills">
           <div class="skill-group"><h3>Languages</h3><ul class="tags"><li>Go</li><li>Java</li><li>Kotlin</li><li>SQL</li><li>C++/C</li><li>JavaScript</li><li>Dart</li></ul></div>
-          <div class="skill-group"><h3>Backend</h3><ul class="tags"><li>REST APIs</li><li>Microservices</li><li>Spring Boot</li><li>Node.js</li><li>Protobuf</li><li>Cron jobs</li><li>RBAC</li></ul></div>
+          <div class="skill-group"><h3>Backend</h3><ul class="tags"><li>REST APIs</li><li>Microservices</li><li>Spring Boot</li><li>Node.js</li><li>Express</li><li>Socket.IO</li><li>Protobuf</li><li>RBAC</li></ul></div>
           <div class="skill-group"><h3>Databases</h3><ul class="tags"><li>PostgreSQL</li><li>DynamoDB</li><li>Firestore</li><li>MongoDB</li><li>Neo4j</li><li>Supabase</li></ul></div>
           <div class="skill-group"><h3>Cloud &amp; tools</h3><ul class="tags"><li>AWS</li><li>GCP</li><li>Docker</li><li>Bazel</li><li>Git</li><li>Linux</li><li>Postman</li></ul></div>
           <div class="skill-group"><h3>Mobile</h3><ul class="tags"><li>Flutter</li><li>Jetpack Compose</li><li>Android</li></ul></div>
