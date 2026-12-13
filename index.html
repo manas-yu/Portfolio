@@ -29,8 +29,9 @@
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#achievements">Achievements</a>
+        <a href="#resume">Resume</a>
         <a href="#contact">Contact</a>
-        <a class="btn btn-small" href="https://drive.google.com/file/d/1eu7S5WLOyE8o2ZDtyVJ734KOHAepMlxF/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn-small" href="https://drive.google.com/file/d/1haxmkxacN3fIcBNAEf4xDXNefbxrEbYW/view?usp=drive_link" target="_blank" rel="noopener">Resume</a>
       </nav>
     </div>
   </header>
@@ -109,6 +110,9 @@ backend engineer · Go · data-heavy systems
                 <li>Shipped an <b>Emergency Room module</b> end to end: visit lifecycle, criteria-based triage and post-care billing from ER tariffs.</li>
                 <li>Built versioned prescription templates with a draft–approval flow and <b>optimistic locking</b>, so edits ship without deploys.</li>
                 <li>Cut a <b>PostgreSQL</b> finance report query from <b>5.4s to 0.59s</b> with index-aware joins and SQL CTEs; gated access via <b>RBAC</b>.</li>
+                <li>Shipped a pharmacy order service with transactional closes, a dose parser for <b>82.5%</b> of prescription lines and cart pricing.</li>
+                <li>Built <b>RESTful</b> admin APIs with transactional <b>bulk CSV ingestion</b> for hospital pricing and catalogues, backed by unit tests.</li>
+                <li>Moved the inpatient <b>bed master</b> off a legacy HIS through a scraper-fed import of 134 beds, with census and billing rules.</li>
                 <li>Refactored procedure logic into <b>pluggable families</b>, adding dialysis, PFT and BCA modules on a shared <b>Protobuf</b> schema.</li>
               </ul>
               <ul class="tags"><li>Go</li><li>Firestore</li><li>PostgreSQL</li><li>Protobuf</li><li>GCP</li><li>Bazel</li></ul>
@@ -155,7 +159,7 @@ backend engineer · Go · data-heavy systems
               <span class="job-place">Remote</span>
             </div>
             <div class="job-body">
-              <h3>Contributor <span class="at">@ Google Summer of Code · Oppia Foundation</span></h3>
+              <h3>Contributor · Maintainer <span class="at">@ Google Summer of Code · Oppia Foundation</span></h3>
               <ul>
                 <li>Delivered <b>45+ pull requests</b> improving end-user experience and developer workflows across multiple codebase modules.</li>
                 <li>Integrated Android Lint into the <b>Bazel</b> build and built a UI-labeling pipeline, improving accessibility scan results by <b>75%</b>.</li>
@@ -278,9 +282,28 @@ backend engineer · Go · data-heavy systems
       </div>
     </section>
 
+    <section id="resume" class="section">
+      <div class="wrap resume">
+        <div class="resume-copy">
+          <header class="section-head">
+            <p class="kicker">05 · Resume</p>
+            <h2>The one-page version</h2>
+          </header>
+          <p class="lead">Everything above on a single page: experience at Even Healthcare, CRED, Swiggy and Google Summer of Code, projects, skills and achievements.</p>
+          <div class="cta">
+            <a class="btn" href="https://drive.google.com/file/d/1haxmkxacN3fIcBNAEf4xDXNefbxrEbYW/view?usp=drive_link" target="_blank" rel="noopener">View resume</a>
+            <a class="btn btn-ghost" href="mailto:manasgupta337@gmail.com">Email me</a>
+          </div>
+        </div>
+        <a class="resume-preview" href="https://drive.google.com/file/d/1haxmkxacN3fIcBNAEf4xDXNefbxrEbYW/view?usp=drive_link" target="_blank" rel="noopener" aria-label="Open my resume">
+          <img src="images/resume-preview.png" alt="Preview of Manas Gupta's one-page resume" loading="lazy">
+        </a>
+      </div>
+    </section>
+
     <section id="contact" class="section contact">
       <div class="wrap">
-        <p class="kicker">05 · Contact</p>
+        <p class="kicker">06 · Contact</p>
         <h2>Let's talk backend.</h2>
         <p class="lead">I'm open to backend engineering roles and interesting problems in data-heavy systems. The quickest way to reach me is email.</p>
         <div class="cta cta-center">

@@ -236,6 +236,16 @@ ul, ol { margin: 0; padding: 0; }
 .edu p { margin: 6px 0 0; }
 .edu .muted { font-size: 14px; }
 
+/* Resume */
+.resume { display: grid; grid-template-columns: 1fr 380px; gap: 56px; align-items: center; }
+.resume .section-head { margin-bottom: 0; }
+.resume-preview {
+  display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--border);
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, .9); transition: transform .2s, border-color .2s;
+}
+.resume-preview:hover { transform: translateY(-3px) rotate(-.5deg); border-color: #34405a; }
+.resume-preview img { width: 100%; height: auto; }
+
 /* Contact */
 .contact { text-align: center; }
 .contact .lead { margin-left: auto; margin-right: auto; }
@@ -256,6 +266,8 @@ ul, ol { margin: 0; padding: 0; }
   .hero-grid { grid-template-columns: 1fr; gap: 44px; }
   .stats, .achievements { grid-template-columns: repeat(2, 1fr); }
   .project-wide { flex-direction: column; }
+  .resume { grid-template-columns: 1fr; }
+  .resume-preview { max-width: 380px; }
   .project-wide .project-img { min-height: 0; height: 240px; border-right: 0; border-bottom: 1px solid var(--border); }
 }
 @media (max-width: 760px) {
